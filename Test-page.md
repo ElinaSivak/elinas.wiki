@@ -1,1 +1,1 @@
-Welcome to the [http://google.com](elinas) wiki! 
+Welcome to the [link](http://google.com) wiki! 
